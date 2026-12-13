@@ -62,13 +62,29 @@ Correlation does not establish causation. These findings are based on the 34-mat
 The project includes visualizations comparing:
 
 1. Top 10 goal scorers
-2. Top 10 key passers
-3. Goals versus shots
-4. Pass completion rates
-5. Shooting conversion rates
-6. Attacking contributions
-7. Top pass completion rates
-8. Pass attempts versus pass completion rate
+   <img width="835" height="415" alt="Screenshot 2026-12-12 at 10 56 06 PM" src="https://github.com/user-attachments/assets/fd3a70c8-52ce-4e20-a8f6-9a5748919f89" />
+
+3. Top 10 key passers
+   <img width="835" height="415" alt="Screenshot 2026-12-12 at 10 58 36 PM" src="https://github.com/user-attachments/assets/16e65f7c-8f93-4438-a6b0-93342459682b" />
+
+5. Goals versus shots
+   <img width="835" height="415" alt="Screenshot 2026-12-12 at 10 58 48 PM" src="https://github.com/user-attachments/assets/c03e9a87-9933-4e86-a886-ccabd12ca33a" />
+
+7. Pass completion rates
+   <img width="835" height="415" alt="Screenshot 2026-12-12 at 10 58 57 PM" src="https://github.com/user-attachments/assets/b8b46aa6-747b-4a29-9360-aa2dc27a449c" />
+
+9. Shooting conversion rates
+    <img width="835" height="415" alt="Screenshot 2026-12-12 at 10 59 30 PM" src="https://github.com/user-attachments/assets/e0248ec4-207f-4c89-b21b-2ff4e50c6130" />
+
+11. Attacking contributions
+    <img width="835" height="415" alt="Screenshot 2026-12-12 at 10 59 57 PM" src="https://github.com/user-attachments/assets/7a63a853-eaf5-4deb-ad08-5bfbe9143c63" />
+
+13. Top pass completion rates
+    <img width="835" height="415" alt="Screenshot 2026-12-12 at 11 01 38 PM" src="https://github.com/user-attachments/assets/e59fc70a-99df-4109-aa58-79d6a440bf25" />
+
+15. Pass attempts versus pass completion rate
+    <img width="835" height="415" alt="Screenshot 2026-12-12 at 11 01 51 PM" src="https://github.com/user-attachments/assets/57b0fddb-b4c7-4239-9224-e35ec3dfc83f" />
+
 
 ## Skills Demonstrated
 
